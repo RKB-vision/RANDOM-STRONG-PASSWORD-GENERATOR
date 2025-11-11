@@ -37,3 +37,4 @@ def generate_password():
 if __name__=="__main__":
     pasw=generate_password()
     print(pasw)
+#THANKS FOR USING THE PASSWORD GENERATOR
